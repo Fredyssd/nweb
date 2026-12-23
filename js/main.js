@@ -593,7 +593,7 @@ if (fondo && frente) {
 }
 
 //Reseña carga de video
-const botonVideo = document.querySelector(".detalle-juego__video-boon");
+const botonVideo = document.querySelector(".detalle-juego__video-boton");
 const videoYoutube = document.querySelector(".detalle-juego__video-mini iframe");
 
 function cargaVideo(){
